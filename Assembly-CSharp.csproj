@@ -47,8 +47,11 @@
   <ItemGroup>
     <Compile Include="Assets/BehaviorTree/Runtime/Test/TreeConfigBuildTest.cs" />
     <Compile Include="Assets/BehaviorTree/Runtime/Core/BehaviorTree.cs" />
+    <Compile Include="Assets/Demo/Scripts/CameraFollow.cs" />
     <Compile Include="Assets/BehaviorTree/Runtime/Core/TreeBuilder.cs" />
+    <Compile Include="Assets/Demo/Scripts/PlayerController.cs" />
     <Compile Include="Assets/BehaviorTree/Runtime/Test/DecoratorTest.cs" />
+    <Compile Include="Assets/Demo/Scripts/MonsterActions.cs" />
     <Compile Include="Assets/BehaviorTree/Runtime/Core/NodeState.cs" />
     <Compile Include="Assets/BehaviorTree/Runtime/Nodes/DecoratorNode.cs" />
     <Compile Include="Assets/TutorialInfo/Scripts/Readme.cs" />
@@ -58,6 +61,7 @@
     <Compile Include="Assets/BehaviorTree/Runtime/Test/BehaviorTreeTest.cs" />
     <Compile Include="Assets/BehaviorTree/Runtime/Nodes/Test/TestNodes.cs" />
     <Compile Include="Assets/BehaviorTree/Runtime/Core/BehaviorTreeRunner.cs" />
+    <Compile Include="Assets/Demo/Scripts/MonsterAI.cs" />
     <Compile Include="Assets/BehaviorTree/Runtime/Nodes/Conditions/ConditionNodes.cs" />
     <Compile Include="Assets/BehaviorTree/Runtime/Test/ConfigTreeTest.cs" />
     <Compile Include="Assets/BehaviorTree/Runtime/Core/Node.cs" />
