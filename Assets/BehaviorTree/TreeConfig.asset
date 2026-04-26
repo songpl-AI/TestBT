@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9aacf32d337e74dcd9628795455a7dd9, type: 3}
+  m_Name: TreeConfig
+  m_EditorClassIdentifier:
+  rootId: root
+  nodes:
+    list:
+    - id: root
+      nodeType: 1
+      name: Root Selector
+      actionType:
+      parameters: '{}'
+      childIds:
+        list:
+        - action1
+        - action2
+    - id: action1
+      nodeType: 2
+      name: Success Action
+      actionType: SuccessAction
+      parameters: '{}'
+      childIds:
+        list: []
+    - id: action2
+      nodeType: 2
+      name: Failure Action
+      actionType: FailureAction
+      parameters: '{}'
+      childIds:
+        list: []

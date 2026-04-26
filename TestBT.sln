@@ -1,0 +1,21 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{e094d579-9bd8-c4e5-7173-50a8041cad18}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{bb4f85a6-935f-3f0a-55d3-8219b38fb094}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{e094d579-9bd8-c4e5-7173-50a8041cad18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e094d579-9bd8-c4e5-7173-50a8041cad18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{bb4f85a6-935f-3f0a-55d3-8219b38fb094}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{bb4f85a6-935f-3f0a-55d3-8219b38fb094}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
